@@ -1,0 +1,15 @@
+-- ============================================================
+-- V5 - Ajustar tabela assento para refletir entidade Java
+-- ============================================================
+
+ALTER TABLE assento
+ADD COLUMN passageiro_id BIGINT NULL,
+ADD COLUMN viagem_id BIGINT NULL;
+
+ALTER TABLE assento
+ADD CONSTRAINT fk_assento_passageiro
+    FOREIGN KEY (passageiro_id) REFERENCES passageiro(id);
+
+ALTER TABLE assento
+ADD CONSTRAINT fk_assento_viagem
+    FOREIGN KEY (viagem_id) REFERENCES viagem(id);

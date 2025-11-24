@@ -1,0 +1,1 @@
+package br.com.xptotec.transportes.domain.enums; public enum TipoOnibus { LEITO, SEMI_LEITO, EXECUTIVO }

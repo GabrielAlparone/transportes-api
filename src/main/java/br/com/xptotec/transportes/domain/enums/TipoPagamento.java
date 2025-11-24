@@ -1,0 +1,1 @@
+package br.com.xptotec.transportes.domain.enums; public enum TipoPagamento { CARTAO, DINHEIRO }

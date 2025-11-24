@@ -1,0 +1,2 @@
+ALTER TABLE viagem
+ADD COLUMN horario_partida DATETIME NULL;
